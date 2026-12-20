@@ -36,24 +36,6 @@ Darüber hinaus unterstützt Zhylon dich bei der Verwaltung von
 Nach der Provisionierung deines Servers kannst du deine Webanwendungen bequem über das Zhylon-Dashboard verwalten und deployen.
 
 
-## Zhylon IP-Adressen
-
-Um deine Server bereitzustellen und mit ihnen zu kommunizieren, benötigt Zhylon SSH-Zugriff.
-Wenn du deine Server so konfiguriert hast, dass der SSH-Zugriff durch IP-Whitelist-Einstellungen eingeschränkt wird, musst du die folgenden Zhylon IP-Adressen zulassen:
-
-- `127.0.0.1`
-- `192.168.0.1`
-
-Du kannst die IP-Adressen auch über die folgende URL abrufen: [https://zhylon.net/ips-v4.txt](https://zhylon.net/ips-v4.txt).
-Dies ist besonders nützlich, wenn du deine Netzwerk- oder Firewall-Infrastruktur automatisieren möchtest.
-
-Wenn du den HTTP-Verkehr einschränkst, muss dein Server auch eingehenden und ausgehenden Verkehr von `zhylon.net` zulassen.
-
-::: tip Hinweis
-Die IP-Adressen von Zhylon können sich gelegentlich ändern; wir werden dich jedoch immer mehrere Wochen im Voraus per E-Mail über eine IP-Änderung informieren.
-:::
-
-
 ## Zhylon API
 
 Zhylon bietet eine leistungsstarke API, mit der du deine Server programmatisch verwalten kannst und Zugriff auf die meisten Funktionen von Zhylon erhältst.

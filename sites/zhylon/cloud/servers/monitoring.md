@@ -1,64 +1,43 @@
 # Monitoring
 
-Erfahre, wie du die Server-Überwachung in Zhylon einrichtest.
+Erfahre, welche Überwachungen du für deinen Server anlegen kannst.
 
-Dies betrifft nur die reine Überwachung von Servern.
-Für die Überwachung von Websites und Projekten siehe [Monitoring für Seiten (aka Sitealarm.de)](../sites/monitoring).
+::: warning Noch nicht verfügbar
+Du kannst Überwachungen bereits anlegen, sie werden aber noch nicht auf dem Server ausgeführt.
+**Zhylon** prüft die Werte also noch nicht und verschickt keine E-Mails.
+Verlasse dich bis dahin nicht auf diese Warnungen.
+:::
 
-### Übersicht
-
-Zhylon kann so konfiguriert werden, dass es die folgenden Metriken deines Servers überwacht und dich per E-Mail benachrichtigt, wenn sich deren Status ändert:
-
-- Durchschnittliche CPU-Auslastung
-- Belegter Speicherplatz
-- Belegter Arbeitsspeicher
+Für die Überwachung von Websites gibt es [Sitealarm](https://sitealarm.app).
 
 
-## Überwachungsarten
+## Metriken
 
-### Durchschnittliche CPU-Auslastung
-
-Dieser Monitor verfolgt die durchschnittliche Systemlast des Servers über ein **einminütiges Intervall**.
-
-
-### Belegter Speicherplatz
-
-Überwacht die **genutzte Speicherkapazität** der primären Festplatte.
+| **Metrik** | **Schwellwert** |
+|---|---|
+| CPU-Auslastung | Durchschnittliche Systemlast (Load Average), `0` bis `1000` |
+| Speicherplatz | Prozent |
+| Belegter Arbeitsspeicher | Prozent |
+| Freier Arbeitsspeicher | Prozent |
 
 
-### Belegter Arbeitsspeicher
+## Überwachung anlegen
 
-Misst, wie viel **RAM aktiv genutzt** wird.
+1. Öffne auf deinem Server den Tab **Monitoring** und klicke auf **New monitor**.
+2. Wähle unter **Metric** die Metrik aus.
+3. Lege fest, ob der Wert mindestens (**at least**) oder höchstens (**at most**) dem Schwellwert entsprechen soll.
+4. Gib den Schwellwert unter **Threshold** ein.
+5. Gib unter **For minutes** an, wie lange die Bedingung erfüllt sein muss. Möglich sind 1 bis 60 Minuten.
+6. Trage unter **Notify email** die E-Mail-Adresse für Benachrichtigungen ein.
 
-
-## Erstellen von Überwachungen
-
-Du kannst eine neue Überwachung im **Monitoring-Tab** innerhalb des Server-Dashboards einrichten.
-So richtest du eine Überwachung ein:
-
-1. **Metrik auswählen**, die überwacht werden soll.
-2. Festlegen, ob der Wert der Metrik `>=` **(größer/gleich)** oder `<=` **(kleiner/gleich)** einem Grenzwert sein soll.
-3. **Schwellwert** (in Prozent) eingeben, ab wann eine Benachrichtigung erfolgen soll.
-4. **Dauer (in Minuten)** festlegen, wie lange der Wert den Schwellwert überschreiten muss, bevor eine Benachrichtigung ausgelöst wird.
-5. **E-Mail-Adresse** angeben, an die Benachrichtigungen gesendet werden sollen.
-6. Auf **"Monitor installieren"** klicken.
-
-Sobald der Monitor aktiv ist, sammelt der Server **Metrikdaten** und sendet eine Benachrichtigung, wenn sich der Zustand ändert.
-
-::: tip Hinweis ⚠
- Zhylon erlaubt nur **eine E-Mail-Adresse** für Benachrichtigungen.
-Falls mehrere Personen informiert werden sollen, empfiehlt es sich, eine **E-Mail-Verteilerliste** (z. B. team@beispiel.de) zu verwenden.
+::: tip Hinweis
+Pro Überwachung ist nur eine E-Mail-Adresse möglich. Für mehrere Personen kannst du eine Verteilerliste verwenden, z. B. `team@example.com`.
 :::
 
 
-### Erfassungsfrequenzen der Metriken
+## Berechtigungen
 
-- CPU-Auslastung & Genutzter Arbeitsspeicher: Daten werden **jede Minute** erfasst.
-- Festplattenspeicher: Daten werden **stündlich** erfasst.
-
-## Berechtigungen für Teams
-
-Die Verwaltung von Server-Monitoren ist in zwei Berechtigungen unterteilt:
-
-- `server:create-monitors` → Erlaubt das Erstellen neuer Überwachungen.
-- `server:delete-monitors` → Erlaubt das Löschen bestehender Überwachungen.
+| **Berechtigung** | **Erlaubt** |
+|---|---|
+| `server:create-monitors` | Überwachungen anlegen |
+| `server:delete-monitors` | Überwachungen löschen |

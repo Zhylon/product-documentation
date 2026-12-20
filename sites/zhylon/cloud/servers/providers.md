@@ -82,7 +82,7 @@ Eine Drosselung der SSH-Anfragen kann dazu führen, dass die Bereitstellung in d
 - Einige Serveranbieter könnten den Inhalt von `/root/.ssh/authorized_keys` ändern.
 Falls dies auf deinen Anbieter zutrifft, stelle sicher, dass sie den Zugriff von Zhylons öffentlichem Schlüssel auf den Server erlauben.
 Du kannst diesen Schlüssel finden, indem du die folgende URL besuchst: [https://zhylon.net/servers/{serverID}/settings](https://zhylon.net/servers/{serverID}/settings).
-- Wenn du den SSH-Zugriff nach IP-Adresse einschränkst, konsultiere die Dokumentation zu den [Zhylon-IP-Adressen](/cloud/general/#zhylon-ip-adressen).
+- Wenn du den SSH-Zugriff nach IP-Adresse einschränkst, stelle sicher, dass Zhylon weiterhin per SSH auf den Server zugreifen kann.
 - Wenn du dein internes Netzwerk durch Network Address Translation (NAT) schützt und öffentliche SSH-Ports auf andere interne SSH-Ports abbildest,
 kannst du Zhylon darüber informieren, indem du das Kontrollkästchen **"Dieser Server befindet sich hinter einem NAT"** aktivierst.
 Dadurch wird ein zusätzliches Eingabefeld **"NAT SSH-Port"** angezeigt, das du verwenden kannst, um Zhylon über den SSH-Port zu informieren, auf den der SSH-Verkehr abgebildet wird.

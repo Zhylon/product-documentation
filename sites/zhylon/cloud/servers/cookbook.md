@@ -151,7 +151,7 @@ Wenn der Server ausgeschaltet ist, starte ihn über das **Dashboard deines Anbie
 - Überprüfe, ob der von Zhylon generierte öffentliche Schlüssel für den Server in den Dateien **`/root/.ssh/authorized_keys`** und **`/home/zhylon/.ssh/authorized_keys`** enthalten ist.
 Dieser Schlüssel ist im „Einstellungen“-Tab deines Server-Management-Panels von Zhylon verfügbar.
 
-- Wenn dein Server hinter einer Firewall steht, stelle sicher, dass du **[Zhylons IP-Adressen](/cloud/general/#zhylon-ip-adressen)** den Zugriff auf den Server erlaubt hast.
+- Wenn dein Server hinter einer Firewall steht, stelle sicher, dass Zhylon per SSH auf den Server zugreifen kann.
 
 - Wenn du Port 22 aus den Firewall-Regeln des Servers entfernt hast, musst du deinen Serveranbieter kontaktieren und ihn bitten, die Regel wiederherzustellen.
 Das Entfernen dieser Regel verhindert, dass Zhylon über SSH auf deinen Server zugreifen kann.

@@ -27,7 +27,7 @@ const columns = computed(() => {
     {
       title: text.ecosystem,
       links: [
-        { text: 'Zhylon', href: 'https://www.zhylon.net' },
+        { text: 'Zhylon', href: 'https://zhylon.net' },
         { text: 'ZhylonID', href: 'https://id.zhylon.net' },
         { text: 'Zhylon Cloud', href: 'https://cloud.zhylon.net' },
         { text: 'Sitealarm', href: 'https://sitealarm.app' },
