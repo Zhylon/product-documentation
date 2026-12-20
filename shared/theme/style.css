@@ -1,0 +1,75 @@
+/* Maps the Zhylon tokens to the variables of the VitePress default theme */
+:root,
+.dark {
+  --vp-font-family-base: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --vp-font-family-mono: 'DM Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --vp-c-bg: var(--zy-bg);
+  --vp-c-bg-alt: var(--zy-soft);
+  --vp-c-bg-elv: var(--zy-surface);
+  --vp-c-bg-soft: var(--zy-soft);
+  --vp-c-border: var(--zy-line);
+  --vp-c-divider: var(--zy-line);
+  --vp-c-gutter: var(--zy-line);
+  --vp-c-text-1: var(--zy-text);
+  --vp-c-text-2: var(--zy-muted);
+  --vp-c-text-3: var(--zy-muted);
+
+  --vp-c-brand-1: var(--zy-accent-text);
+  --vp-c-brand-2: var(--zy-accent-text);
+  --vp-c-brand-3: var(--zy-a-strong);
+  --vp-c-brand-soft: color-mix(in srgb, var(--zy-a) 12%, transparent);
+
+  --vp-button-brand-bg: var(--zy-a-strong);
+  --vp-button-brand-hover-bg: color-mix(in srgb, var(--zy-a-strong) 88%, #000);
+  --vp-button-brand-active-bg: color-mix(in srgb, var(--zy-a-strong) 80%, #000);
+
+  --vp-sidebar-bg-color: var(--zy-bg);
+  --vp-nav-bg-color: var(--zy-bg);
+  --vp-home-hero-name-color: var(--zy-text);
+  --vp-code-color: var(--zy-text);
+
+  /* Notes are status colours, never the brand colour (DESIGN.md §3.3) */
+  --vp-custom-block-tip-border: transparent;
+  --vp-custom-block-tip-text: var(--zy-text);
+  --vp-custom-block-tip-bg: color-mix(in srgb, var(--zy-info) 12%, transparent);
+  --vp-custom-block-tip-code-bg: color-mix(in srgb, var(--zy-info) 12%, transparent);
+  --vp-custom-block-warning-text: var(--zy-text);
+  --vp-custom-block-warning-bg: color-mix(in srgb, var(--zy-warning) 12%, transparent);
+  --vp-custom-block-warning-code-bg: color-mix(in srgb, var(--zy-warning) 12%, transparent);
+  --vp-custom-block-danger-text: var(--zy-text);
+  --vp-custom-block-danger-bg: color-mix(in srgb, var(--zy-danger) 12%, transparent);
+  --vp-custom-block-danger-code-bg: color-mix(in srgb, var(--zy-danger) 12%, transparent);
+}
+
+.custom-block.tip .custom-block-title { color: var(--zy-info); }
+.custom-block.warning .custom-block-title { color: var(--zy-warning); }
+.custom-block.danger .custom-block-title { color: var(--zy-danger); }
+
+.vp-doc h1,
+.vp-doc h2,
+.VPHero .name {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.vp-doc a { text-decoration: none; }
+.vp-doc a:hover { text-decoration: underline; }
+
+/* The mark is portrait: fixed height, the width follows (DESIGN.md §2) */
+.VPNavBarTitle .logo { width: auto; height: 32px; }
+
+.Layout .VPButton.medium { border-radius: 8px; }
+
+.Layout .VPFeature {
+  border-color: var(--zy-line);
+  background-color: var(--zy-surface);
+}
+
+/* Left-aligned hero on all screen sizes (DESIGN.md §6) */
+.Layout .VPHero.has-image .container { text-align: left; }
+.Layout .VPHero.has-image .actions { justify-content: flex-start; }
+.Layout .VPHero.has-image .name,
+.Layout .VPHero.has-image .tagline { margin-left: 0; margin-right: 0; }
+.Layout .VPHero .image-src { max-height: 240px; }
