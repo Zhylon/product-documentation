@@ -1,0 +1,289 @@
+{
+  "/api/": [
+    "sitealarm-api",
+    "los-geht-s",
+    "api-endpunkt",
+    "response-data-format",
+    "erstellen-eines-api-schlussels",
+    "api-authentifizierung",
+    "monitore",
+    "alle-monitore-abrufen",
+    "request",
+    "einen-bestimmten-monitor-abrufen",
+    "request-2",
+    "einen-neuen-monitor-erstellen",
+    "request-3",
+    "parameters"
+  ],
+  "/api/plans.html": [
+    "plane-limits",
+    "alle-offentlichen-plane-abrufen",
+    "request",
+    "response",
+    "eigene-limits-abrufen",
+    "request-2",
+    "response-2"
+  ],
+  "/api/self-hosted-location.html": [
+    "standorte-fur-sitealarm-bereitstellen",
+    "was-ist-ein-standort",
+    "registrierung",
+    "kommunikationsablauf",
+    "get-api-probe-monitors",
+    "post-api-probe-heartbeat",
+    "post-api-probe-results",
+    "referenzimplementierung"
+  ],
+  "/en/api/": [
+    "sitealarm-api",
+    "getting-started",
+    "api-endpoint",
+    "response-data-format",
+    "creating-an-api-key",
+    "api-authentication",
+    "monitors",
+    "retrieve-all-monitors",
+    "request",
+    "retrieve-a-specific-monitor",
+    "request-2",
+    "create-a-new-monitor",
+    "request-3",
+    "parameters"
+  ],
+  "/en/api/plans.html": [
+    "plans-limits",
+    "retrieve-all-public-plans",
+    "request",
+    "response",
+    "retrieve-your-own-limits",
+    "request-2",
+    "response-2"
+  ],
+  "/en/api/self-hosted-location.html": [
+    "deploying-locations-for-sitealarm",
+    "what-is-a-location",
+    "adding-locations"
+  ],
+  "/en/faq/domain-verification.html": [
+    "domain-verification",
+    "dns-verification",
+    "meta-tag-verification",
+    "file-verification",
+    "deployment-via-zhylon"
+  ],
+  "/en/faq/": [
+    "overview"
+  ],
+  "/en/faq/migrate-from-others.html": [
+    "migration-from-other-providers",
+    "uptimerobot"
+  ],
+  "/en/faq/robots-txt.html": [
+    "robots-txt",
+    "standard-robots-txt"
+  ],
+  "/en/faq/user-agent.html": [
+    "user-agent-policy",
+    "why-we-use-our-own-user-agent",
+    "current-user-agent",
+    "meaning-of-the-components",
+    "transition-period-during-changes-rollouts",
+    "which-requests-sitealarm-typically-sends",
+    "recommendations-for-operators",
+    "_1-handling-sitealarm-in-firewalls-wafs",
+    "_2-rate-limits",
+    "_3-logging",
+    "troubleshooting",
+    "we-see-requests-from-sitealarm-is-this-a-bot-attack",
+    "why-do-we-see-multiple-user-agents",
+    "can-i-block-sitealarm",
+    "we-use-a-waf-that-blocks-monitoring",
+    "alternative-user-agents",
+    "overview",
+    "allowlisting",
+    "option-1-allow-all-sitealarm-modules-recommended",
+    "option-2-allow-only-individual-modules",
+    "notes",
+    "changes-to-this-policy"
+  ],
+  "/en/features/app-health.html": [
+    "app-health",
+    "getting-started",
+    "two-delivery-modes-poll-or-push",
+    "respond-with-your-health-check-results-poll-mode",
+    "pushing-results-to-sitealarm-push-mode",
+    "integrating-with-your-application",
+    "structure-of-a-check-result",
+    "possible-status-values",
+    "viewing-health-check-results-in-sitealarm",
+    "finishedat-and-stale-results",
+    "getting-notified-about-problems",
+    "adding-and-removing-health-checks",
+    "laravel",
+    "php-applications",
+    "all-other-languages",
+    "limits"
+  ],
+  "/en/features/broken-links.html": [
+    "broken-links"
+  ],
+  "/en/features/certificates.html": [
+    "ssl-certificates",
+    "what-gets-checked",
+    "how-often-is-it-checked",
+    "notifications-about-problems",
+    "viewing-certificate-data",
+    "enabling-disabling",
+    "access-via-the-api"
+  ],
+  "/en/features/domain-verification.html": [
+    "domain-verification",
+    "what-does-verification-confirm",
+    "which-checks-require-verification",
+    "robots-txt-always-applies"
+  ],
+  "/en/features/heartbeats.html": [
+    "heartbeats",
+    "getting-started",
+    "two-ping-urls",
+    "reporting-success-or-failure",
+    "interval-and-tolerance",
+    "detecting-missed-pings",
+    "notifications",
+    "pausing",
+    "history",
+    "managing-via-the-api",
+    "limits"
+  ],
+  "/en/features/": [
+    "introduction"
+  ],
+  "/en/features/mixed-content.html": [
+    "mixed-content"
+  ],
+  "/en/features/monitoring.html": [
+    "monitoring",
+    "various-uptime-checks",
+    "check-frequency",
+    "what-counts-as-downtime",
+    "our-locations",
+    "adding-locations"
+  ],
+  "/en/features/search.html": [
+    "search",
+    "usage",
+    "visibility"
+  ],
+  "/en/": [],
+  "/faq/domain-verification.html": [
+    "domain-verifizierung",
+    "dns-verifizierung",
+    "meta-tag-verifizierung",
+    "datei-verifizierung",
+    "deployment-via-zhylon"
+  ],
+  "/faq/": [
+    "ubersicht"
+  ],
+  "/faq/migrate-from-others.html": [
+    "migration-von-anderen-anbietern",
+    "uptimerobot"
+  ],
+  "/faq/robots-txt.html": [
+    "robots-txt",
+    "standard-robots-txt"
+  ],
+  "/faq/user-agent.html": [
+    "user-agent-policy",
+    "warum-wir-einen-eigenen-user-agent-verwenden",
+    "aktueller-user-agent",
+    "bedeutung-der-bestandteile",
+    "ubergangsphase-bei-anderungen-rollouts",
+    "welche-requests-sitealarm-typischerweise-sendet",
+    "empfehlungen-fur-betreiber",
+    "_1-sitealarm-in-firewalls-wafs-behandeln",
+    "_2-rate-limits",
+    "_3-logging",
+    "troubleshooting",
+    "„wir-sehen-requests-von-sitealarm-ist-das-ein-bot-angriff",
+    "„warum-sehen-wir-mehrere-user-agents",
+    "„kann-ich-sitealarm-blocken",
+    "„wir-nutzen-einen-waf-der-monitoring-blockt",
+    "alternative-user-agents",
+    "ubersicht",
+    "freigabe-whitelisting",
+    "option-1-alle-sitealarm-module-erlauben-empfohlen",
+    "option-2-nur-einzelne-module-erlauben",
+    "hinweise",
+    "anderungen-an-dieser-policy"
+  ],
+  "/features/app-health.html": [
+    "app-health",
+    "los-geht-s",
+    "zwei-ubertragungsarten-abruf-poll-oder-push",
+    "antworte-mit-ergebnissen-deiner-health-checks-poll-modus",
+    "ergebnisse-an-sitealarm-pushen-push-modus",
+    "integration-in-deine-anwendung",
+    "aufbau-eines-check-ergebnisses",
+    "mogliche-status-werte",
+    "anzeigen-der-ergebnisse-der-health-checks-in-sitealarm",
+    "finishedat-und-veraltete-ergebnisse",
+    "benachrichtigung-uber-probleme-erhalten",
+    "hinzufugen-und-entfernen-von-health-checks",
+    "laravel",
+    "php-anwendungen",
+    "alle-anderen-sprachen",
+    "grenzen-und-limits"
+  ],
+  "/features/broken-links.html": [
+    "defekte-links"
+  ],
+  "/features/certificates.html": [
+    "ssl-zertifikate",
+    "was-wird-gepruft",
+    "wie-oft-wird-gepruft",
+    "benachrichtigung-uber-probleme",
+    "anzeigen-der-zertifikatsdaten",
+    "aktivieren-deaktivieren",
+    "zugriff-uber-die-api"
+  ],
+  "/features/domain-verification.html": [
+    "domain-verifizierung",
+    "was-bestatigt-die-verifizierung",
+    "welche-checks-brauchen-eine-verifizierung",
+    "robots-txt-gilt-immer"
+  ],
+  "/features/heartbeats.html": [
+    "heartbeats",
+    "los-geht-s",
+    "zwei-ping-urls",
+    "erfolg-oder-fehler-melden",
+    "intervall-und-toleranz",
+    "verpasste-pings-erkennen",
+    "benachrichtigungen",
+    "pausieren",
+    "verlauf",
+    "verwalten-uber-die-api",
+    "limits"
+  ],
+  "/features/": [
+    "einfuhrung"
+  ],
+  "/features/mixed-content.html": [
+    "gemischte-inhalte"
+  ],
+  "/features/monitoring.html": [
+    "monitoring",
+    "verschiedene-verfugbarkeitsprufung",
+    "uberprufungsfrequenz",
+    "was-ist-nichtverfugbarkeit",
+    "unsere-standorte",
+    "standorte-hinzufugen"
+  ],
+  "/features/search.html": [
+    "suche",
+    "nutzung",
+    "sichtbarkeit"
+  ],
+  "/": []
+}

@@ -1,0 +1,43 @@
+/*
+ * Tokens from DESIGN.md §3 and §7 (DECISION-013). Do not change them here, change DESIGN.md first.
+ * Differences to §7: VitePress marks dark mode with the class "dark" instead of data-bs-theme,
+ * and the Bootstrap variables are left out because VitePress brings its own components.
+ */
+:root {
+  --zy-bg: #ffffff;
+  --zy-soft: #f6f7f9;
+  --zy-surface: #ffffff;
+  --zy-line: #e4e7ec;
+  --zy-text: #111418;
+  --zy-muted: #5a6472;
+
+  --zy-success: #15803d;
+  --zy-warning: #b45309;
+  --zy-danger: #dc2626;
+  --zy-info: #0369a1;
+}
+
+.dark {
+  --zy-bg: #0d0f12;
+  --zy-soft: #14171c;
+  --zy-surface: #14171c;
+  --zy-line: #262b33;
+  --zy-text: #e8eaee;
+  --zy-muted: #98a1ae;
+
+  --zy-success: #4ade80;
+  --zy-warning: #fbbf24;
+  --zy-danger: #f87171;
+  --zy-info: #38bdf8;
+}
+
+/* Accents, the only thing that differs between products */
+:root, [data-product='umbrella'] { --zy-a: #f14f43; --zy-a-strong: #d63a2f; --zy-a-dark-text: #f14f43; }
+[data-product='sitealarm'] { --zy-a: #16a34a; --zy-a-strong: #15803d; --zy-a-dark-text: #4ade80; }
+[data-product='captcha'] { --zy-a: #2563eb; --zy-a-strong: #2563eb; --zy-a-dark-text: #60a5fa; }
+[data-product='realtime'] { --zy-a: #0891b2; --zy-a-strong: #0e7490; --zy-a-dark-text: #22d3ee; }
+
+/* Set per element, because the overview shows several accents on one page */
+:root, [data-product] { --zy-accent-text: var(--zy-a-strong); }
+.dark, .dark [data-product] { --zy-accent-text: var(--zy-a-dark-text); }
+.dark[data-product] { --zy-accent-text: var(--zy-a-dark-text); }
